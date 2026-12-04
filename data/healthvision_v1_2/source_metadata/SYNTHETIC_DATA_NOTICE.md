@@ -1,0 +1,2 @@
+# Synthetic Data Notice
+All names, organizations, people, IDs, scene specifications and example content in this package are invented for demonstration. No real patient records, patient images, private company data or proprietary healthcare material are included. Fictional brand names have not been checked for trademark availability. Public legal references are real sources, but applicability must be assessed by qualified reviewers.

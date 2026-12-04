@@ -1,0 +1,4 @@
+﻿pair_id,source_image_id,target_image_id,source_market_language,target_market_language,source_copy,target_copy_or_instruction,locked_invariants,known_issue,related_rule_id
+HV-LOC-001,HV-IMG-001,HV-IMG-006,US/en-US,DE/de-DE,No source text; add approved German heading only if requested,handwashing action; sink; soap dispenser,Text overlaps object,HV-TXT-006,
+HV-LOC-002,HV-IMG-002,HV-IMG-002-DE,DE/de-DE,DE/de-DE,"Your care, clearly explained",Ihre Versorgung – klar erklärt,consultation; meaning; qualifiers,No added claim,HV-LOC-001
+HV-LOC-003,HV-IMG-004,HV-IMG-004-HI,IN/en-IN,IN/hi-IN,BP Monitor,बीपी मॉनिटर,cuff; monitor; connection; no reading,Validate script and layout,HV-LOC-002

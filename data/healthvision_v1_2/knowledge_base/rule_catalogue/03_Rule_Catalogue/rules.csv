@@ -1,0 +1,33 @@
+﻿rule_id,category,rule_name,default_severity,applicability,detection_method,evidence_required,recommended_action,automation_boundary
+HV-TXT-001,Text,Spelling error,Warning,Any visible text,OCR + language checker,Token and bounding box,Correct from approved copy,Human confirms
+HV-TXT-002,Text,Grammar/punctuation,Warning,Any visible text,Locale language checker,Phrase and locale,Edit without changing meaning,Human confirms
+HV-TXT-003,Text,Wrong language,Major,Market-targeted text image,OCR language ID vs brief,Detected vs target language,Translate approved copy,Automated + human
+HV-TXT-004,Text,Missing/duplicated text,Major,Text-required brief,OCR vs approved copy,Missing/duplicate span,Restore/remove copy,Automated
+HV-TXT-005,Text,Clipping/truncation,Major,Visible text,OCR boxes vs image edge,Clipped region,Reflow layout,Automated
+HV-TXT-006,Text,Text overlaps face/key object,Warning,Overlay text,OCR/object boxes,Intersecting regions,Move to safe area,Automated + human
+HV-TXT-007,Text,Low OCR confidence,Advisory,Visible text,OCR confidence,Token and score,Inspect manually,Human
+HV-TXT-008,Text,Wrong locale format,Warning,Locale-specific text,Locale parser,Value and expected format,Correct format and verify units,Human confirms
+HV-VIS-001,Visual,Low resolution,Warning,All images,Image metadata,Pixel dimensions,Regenerate/export at target size,Automated
+HV-VIS-002,Visual,Blur/artifacts,Warning,All images,Image quality model,Region/score,Regenerate or repair,Human confirms
+HV-VIS-003,Visual,Poor contrast,Major,Text/key content,Contrast measurement,Foreground/background,Increase contrast,Automated
+HV-VIS-004,Visual,Unsafe crop,Major,Required objects,Object box vs safe margin,Object at crop edge,Reframe,Human confirms
+HV-MED-001,Medical visual,Required component missing,Major,Reference-constrained object,Part detection vs reference,Missing component,Compare with approved reference,Human
+HV-MED-002,Medical visual,Anatomy/orientation mismatch,Critical,Anatomy with supplied reference,Reference comparison,Anatomical region,Escalate to qualified reviewer,Human required
+HV-MED-003,Medical visual,Clinical context unsupported,Major,Clinical scene,Vision vs brief,Scene attribute,Revise to brief,Human
+HV-MED-004,Medical visual,Clinical detail unverifiable,Advisory,Reference absent/unclear,Evidence gate,Missing reference/unclear region,Obtain authoritative reference,Human
+HV-MSG-001,Message,Visual implies unsupported benefit,Critical,Promotional/outcome content,Multimodal net-impression review,Image/text elements,Remove or substantiate through approved process,Legal/human
+HV-MSG-002,Message,Before/after implies guaranteed result,Major,Before/after composition,Semantic/layout review,Paired regions,Remove or qualify using approved basis,Human
+HV-MSG-003,Message,Image contradicts approved message,Major,Brief contains message,Image-to-brief comparison,Contradictory element,Regenerate/revise,Human
+HV-BRD-001,Brand,Wrong wordmark,Major,Brand required,OCR vs configured name,Observed vs expected,Use approved asset,Automated
+HV-BRD-002,Brand,Unapproved palette,Warning,Brand-guided image,Pixel sampling vs config,Color delta,Use palette,Automated
+HV-BRD-003,Brand,Logo distorted/cropped,Major,Logo visible,Geometry/region review,Logo box,Use unmodified asset,Human
+HV-BRD-004,Brand,Unapproved partner logo,Major,Brand-governed image,Logo detection vs allowlist,Logo region,Remove or verify authorization,Human
+HV-LOC-001,Localization,Translation changes meaning,Critical,Localized text,Bilingual semantic comparison,Source/target spans,Correct and specialist review,Human required
+HV-LOC-002,Localization,Medical invariant changed,Critical,Localized image,Image pair/reference comparison,Changed region,Restore invariant,Human required
+HV-LOC-003,Localization,Unrequested/stereotyped adaptation,Major,Localized context,Brief-to-image review,Unrequested element,Revert or obtain direction,Human
+HV-PRV-001,Privacy,Potential identifiable patient content,Major,Uploaded/external image,Face/text/metadata screening,Potential identifier,"Confirm synthetic status, consent and lawful basis",Privacy review
+HV-ACC-001,Accessibility,Meaning conveyed by colour only,Warning,Infographic-like image,Visual review,Colour-coded elements,Add labels/patterns,Human
+HV-ACC-002,Accessibility,Small/low-contrast essential text,Major,Text-bearing image,OCR size/contrast,Text region,Increase size/contrast,Automated
+HV-REG-001,Market scope,Applicability unclear,Advisory,Product/device/claim unclear,Applicability gate,Unknown fields,Do not apply; obtain expert review,Legal/human
+HV-REG-002,Market scope,Potential claim substantiation issue,Critical,Health advertising claim,Claim extraction + evidence check,Claim/implied visual,Attach approved evidence or escalate,Legal/human
+HV-REV-001,Workflow,Human review gate,Major,Critical/unverified findings,Workflow state,Unresolved findings,Send to authorized reviewer,Workflow

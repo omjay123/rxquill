@@ -1,0 +1,11 @@
+﻿market,reference,applicability_gate,source_type,review_boundary
+US,FDA prescription drug/biologic promotion,Only within product and promotional scope,Law/regulation,Legal review
+US,FTC health advertising,Health-related commercial advertising/claims; fact-specific,Law + guidance,Legal review
+US,HIPAA,PHI and covered entity/business associate contexts,Privacy law,Privacy review
+DE,HWG,Healthcare/therapeutic advertising within statutory scope,National law,Legal review
+DE,EU MDR 2017/745,Medical devices within scope,EU regulation,Regulatory review
+DE,EU IVDR 2017/746,IVD devices within scope,EU regulation,Regulatory review
+DE,GDPR,Personal data processing within scope,EU regulation,Privacy review
+IN,UCPMP 2024,Pharmaceutical marketing within scope,Government-issued code,Legal/industry review
+IN,UCMPMD 2024,Medical-device marketing within scope,Government-issued code,Legal/industry review
+IN,ASCI Code,Advertising within voluntary self-regulatory scope,Self-regulatory code,Advertising review

@@ -1,0 +1,12 @@
+﻿market,source_title,issuing_body,source_type,scope_note,official_url,caveat
+US,FDA advertising/promotional labeling laws,FDA,Regulatory reference,Prescription drugs/biologics within scope,https://www.fda.gov/vaccines-blood-biologics/labeling-cber-regulated-products/laws-regulations-about-advertising-promotional-labeling,Not universal healthcare-image law
+US,Health Products Compliance Guidance,FTC,Business guidance,Health-related advertising and claims,https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance,"Guidance, not itself a statute or safe harbor"
+US,HIPAA for Professionals,HHS,Privacy guidance,PHI and covered entity/business associate contexts,https://www.hhs.gov/hipaa/for-professionals/index.html,Not a general design rule
+DE,Heilmittelwerbegesetz,German Federal Ministry of Justice,National law,Healthcare/therapeutic advertising within statutory scope,https://www.gesetze-im-internet.de/heilmwerbg/,Official text in German; scope review required
+DE,Regulation (EU) 2017/745 MDR,European Union,EU regulation,Medical devices within scope,https://eur-lex.europa.eu/eli/reg/2017/745/oj/eng,Use current consolidated text
+DE,Regulation (EU) 2017/746 IVDR,European Union,EU regulation,IVD devices within scope,https://eur-lex.europa.eu/eli/reg/2017/746,Use current consolidated text
+DE,GDPR Regulation (EU) 2016/679,European Union,EU regulation,Personal data processing within scope,https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng,Privacy counsel should assess facts
+IN,UCPMP 2024,"Department of Pharmaceuticals, India",Government-issued code,Pharmaceutical marketing practices within scope,https://www.pharma-dept.gov.in/en/policy/uniform-code-pharmaceutical-marketing-practices-ucpmp-2024-reg,Check amendments; not universal healthcare law
+IN,UCMPMD 2024,"Department of Pharmaceuticals, India",Government-issued code,Medical-device marketing practices within scope,https://pharma-dept.gov.in/en/policy,Check current amendments
+IN,ASCI Code,Advertising Standards Council of India,Self-regulatory code,Advertising within ASCI scope,https://www.ascionline.in/the-asci-code/,"Voluntary self-regulation, not government body"
+GLOBAL,Applying communication for health: planning guide,WHO,Public health guidance,"Health communication planning, testing and evaluation",https://www.who.int/publications/i/item/9789290621041,"Guidance, not advertising law"

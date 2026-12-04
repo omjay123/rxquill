@@ -1,0 +1,28 @@
+{
+  "image_id": "string",
+  "question_id": "string",
+  "question": "string",
+  "ground_truth": "string|number|boolean",
+  "answer_source": "scene_spec|deterministic_validator|human_annotation",
+  "evidence_regions": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "coordinate_system": "normalized_0_to_1"
+    }
+  ],
+  "validation": {
+    "spec_valid": false,
+    "render_matches_spec": false,
+    "question_answerable": false,
+    "answer_verified": false
+  },
+  "model_prediction": {
+    "model_name": "string",
+    "answer": "string",
+    "confidence": 0.0,
+    "evidence_regions": []
+  }
+}

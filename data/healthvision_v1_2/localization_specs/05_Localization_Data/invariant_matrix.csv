@@ -1,0 +1,9 @@
+﻿invariant_id,element,policy,definition,validation_method
+HV-INV-001,Medical object identity,Preserve,Object category and role,Vision/reference comparison
+HV-INV-002,Device components,Preserve,Required parts and connections,Part detection/reference
+HV-INV-003,Anatomy/orientation,Preserve,Supplied anatomical reference,Specialist review
+HV-INV-004,Core message,Preserve,Meaning and claim qualifiers,Semantic comparison/human
+HV-INV-005,Brand identity,Preserve,"Wordmark, palette and locked assets",Deterministic/visual
+HV-INV-006,Contextual details,May adapt if requested,"Setting, symbols, wardrobe",Brief-to-image comparison
+HV-INV-007,Visible text,Translate if approved,"Meaning, negation, qualifiers",OCR/bilingual review
+HV-INV-008,Audience representation,Only explicit adaptation,No stereotype or inferred demographics,Human review

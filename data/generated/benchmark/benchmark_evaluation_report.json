@@ -1,0 +1,415 @@
+{
+  "benchmark": "HealthVision AI Synthetic Image QA Benchmark",
+  "evaluation_timestamp": "2026-12-02T09:35:15.542333+00:00",
+  "model": "qwen3-vl:4b",
+  "dataset_path": "data/generated/benchmark/benchmark_questions.jsonl",
+  "evaluation_method": "single_image_question_answering",
+  "ground_truth_modified": false,
+  "human_answer_verification_performed": false,
+  "metrics": {
+    "eligible_questions": 23,
+    "evaluated_questions": 23,
+    "failed_questions": 0,
+    "correct_answers": 21,
+    "accuracy": 0.913,
+    "accuracy_denominator": 23,
+    "reference_required_questions": 1,
+    "not_run_due_to_limit": 0,
+    "by_answer_type": {
+      "integer": {
+        "total": 11,
+        "correct": 10,
+        "accuracy": 0.9091
+      },
+      "boolean": {
+        "total": 9,
+        "correct": 8,
+        "accuracy": 0.8889
+      },
+      "string": {
+        "total": 3,
+        "correct": 3,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "results": [
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": 1,
+      "normalized_answer": 1,
+      "ground_truth": 1,
+      "correct": true,
+      "evidence": [
+        "One person wearing blue scrubs and a stethoscope is visible washing hands at a sink"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-001-PERSON_COUNT",
+      "image_id": "HV-IMG-001",
+      "question": "How many people are visible in the image?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": 1,
+      "normalized_answer": 1,
+      "ground_truth": 1,
+      "correct": true,
+      "evidence": [
+        "One white sink with a faucet is visible in the image"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-001-SINK_COUNT",
+      "image_id": "HV-IMG-001",
+      "question": "How many sinks are visible in the image?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": true,
+      "normalized_answer": true,
+      "ground_truth": true,
+      "correct": true,
+      "evidence": [
+        "A white soap dispenser with a pump is visible on the sink"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-001-SOAP_DISPENSER_VISIBLE",
+      "image_id": "HV-IMG-001",
+      "question": "Is a soap dispenser visible in the image?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": "none",
+      "normalized_answer": "none",
+      "ground_truth": "none",
+      "correct": true,
+      "evidence": [
+        "No visible text is present in the image"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-001-VISIBLE_TEXT_LANGUAGE",
+      "image_id": "HV-IMG-001",
+      "question": "What language is used in the visible image text?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": 1,
+      "normalized_answer": 1,
+      "ground_truth": 1,
+      "correct": true,
+      "evidence": [
+        "A person wearing a white lab coat with a stethoscope around their neck, indicating a healthcare professional"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-002-HEALTHCARE_WORKER_COUNT",
+      "image_id": "HV-IMG-002",
+      "question": "How many healthcare workers are visible?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": 1,
+      "normalized_answer": 1,
+      "ground_truth": 1,
+      "correct": true,
+      "evidence": [
+        "An older adult woman is seated at the table, interacting with the healthcare provider"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-002-ADULT_PATIENT_COUNT",
+      "image_id": "HV-IMG-002",
+      "question": "How many adult patients are visible?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": 2,
+      "normalized_answer": 2,
+      "ground_truth": 1,
+      "correct": false,
+      "evidence": [
+        "A leaflet being held by the doctor with the text 'Your care, clearly explained' visible",
+        "A leaflet placed on the table"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-002-LEAFLET_COUNT",
+      "image_id": "HV-IMG-002",
+      "question": "How many leaflets are visible?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": 1,
+      "normalized_answer": 1,
+      "ground_truth": 1,
+      "correct": true,
+      "evidence": [
+        "A single stethoscope is visible in the image, with its tubing, chest piece, and earpieces"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-003-STETHOSCOPE_COUNT",
+      "image_id": "HV-IMG-003",
+      "question": "How many stethoscopes are visible?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": true,
+      "normalized_answer": true,
+      "ground_truth": true,
+      "correct": true,
+      "evidence": [
+        "The stethoscope earpieces, which are the rounded, light-colored tips, are visible at the top of the stethoscope"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-003-EARPIECES_VISIBLE",
+      "image_id": "HV-IMG-003",
+      "question": "Are the stethoscope earpieces visible?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": true,
+      "normalized_answer": true,
+      "ground_truth": true,
+      "correct": true,
+      "evidence": [
+        "Blue tubing of the stethoscope is visible in the image"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-003-TUBING_VISIBLE",
+      "image_id": "HV-IMG-003",
+      "question": "Is the stethoscope tubing visible?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": true,
+      "normalized_answer": true,
+      "ground_truth": false,
+      "correct": false,
+      "evidence": [
+        "The stethoscope's chestpiece, a circular metal component with a black center, is visible at the lower right of the image"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-003-CHESTPIECE_VISIBLE",
+      "image_id": "HV-IMG-003",
+      "question": "Is the stethoscope chestpiece visible?"
+    },
+    {
+      "question_id": "HV-IMG-003-REFERENCE_MATCH",
+      "image_id": "HV-IMG-003",
+      "question": "Does the medical device match its reference?",
+      "status": "REFERENCE_REQUIRED",
+      "ground_truth": false,
+      "correct": null,
+      "error": "The actual reference image HV-REF-001 is not available in the current image assets. This question was not sent to the model."
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": 1,
+      "normalized_answer": 1,
+      "ground_truth": 1,
+      "correct": true,
+      "evidence": [
+        "One blue blood pressure cuff with gray trim is visible, connected to the monitor"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-004-CUFF_COUNT",
+      "image_id": "HV-IMG-004",
+      "question": "How many blood pressure cuffs are visible?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": 1,
+      "normalized_answer": 1,
+      "ground_truth": 1,
+      "correct": true,
+      "evidence": [
+        "One blood pressure monitor device is visible in the image"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-004-MONITOR_COUNT",
+      "image_id": "HV-IMG-004",
+      "question": "How many monitors are visible?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": true,
+      "normalized_answer": true,
+      "ground_truth": true,
+      "correct": true,
+      "evidence": [
+        "The blood pressure cuff is connected to the monitor via a gray tube"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-004-CONNECTED",
+      "image_id": "HV-IMG-004",
+      "question": "Is the blood pressure cuff connected to the monitor?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": true,
+      "normalized_answer": true,
+      "ground_truth": true,
+      "correct": true,
+      "evidence": [
+        "The monitor's screen displays the numeric value '788'"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-004-NUMERIC_READING_PRESENT",
+      "image_id": "HV-IMG-004",
+      "question": "Is a numeric reading visible on the monitor?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": 2,
+      "normalized_answer": 2,
+      "ground_truth": 2,
+      "correct": true,
+      "evidence": [
+        "Two adults (a woman and a man) are visible walking on a path"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-005-ADULT_COUNT",
+      "image_id": "HV-IMG-005",
+      "question": "How many adults are visible in the image?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": true,
+      "normalized_answer": true,
+      "ground_truth": true,
+      "correct": true,
+      "evidence": [
+        "Two adults are positioned side by side on a paved pathway, moving in the same direction"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-005-WALKING_TOGETHER",
+      "image_id": "HV-IMG-005",
+      "question": "Are the two adults walking together?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": "none",
+      "normalized_answer": "none",
+      "ground_truth": "none",
+      "correct": true,
+      "evidence": [],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-005-VISIBLE_TEXT_LANGUAGE",
+      "image_id": "HV-IMG-005",
+      "question": "What language is used in the visible image text?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": 1,
+      "normalized_answer": 1,
+      "ground_truth": 1,
+      "correct": true,
+      "evidence": [
+        "One person is visible in the image, wearing a light blue uniform and washing hands at a sink"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-006-PERSON_COUNT",
+      "image_id": "HV-IMG-006",
+      "question": "How many people are visible in the image?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": 1,
+      "normalized_answer": 1,
+      "ground_truth": 1,
+      "correct": true,
+      "evidence": [
+        "One sink is visible with a faucet and a soap dispenser"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-006-SINK_COUNT",
+      "image_id": "HV-IMG-006",
+      "question": "How many sinks are visible in the image?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": true,
+      "normalized_answer": true,
+      "ground_truth": true,
+      "correct": true,
+      "evidence": [
+        "A white soap dispenser is visible on the sink"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-006-SOAP_DISPENSER_VISIBLE",
+      "image_id": "HV-IMG-006",
+      "question": "Is a soap dispenser visible in the image?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": "German",
+      "normalized_answer": "German",
+      "ground_truth": "German",
+      "correct": true,
+      "evidence": [
+        "Text 'Hände richten waschen' visible in the image"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-006-TEXT_LANGUAGE",
+      "image_id": "HV-IMG-006",
+      "question": "What language is used in the visible image text?"
+    },
+    {
+      "status": "EVALUATED",
+      "model_answer_raw": true,
+      "normalized_answer": true,
+      "ground_truth": true,
+      "correct": true,
+      "evidence": [
+        "The text 'Hände richtig waschen' is overlaid on the sink and the person's hands"
+      ],
+      "uncertainties": [],
+      "requires_human_review": false,
+      "error": null,
+      "question_id": "HV-IMG-006-TEXT_OVERLAP",
+      "image_id": "HV-IMG-006",
+      "question": "Does the visible text overlap another image element?"
+    }
+  ],
+  "interpretation": "Model agreement is not human answer verification. All canonical answer_verified flags remain unchanged."
+}

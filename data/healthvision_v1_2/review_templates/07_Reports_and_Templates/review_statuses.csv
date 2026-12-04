@@ -1,0 +1,7 @@
+status,meaning
+PENDING,Awaiting reviewer
+IN_REVIEW,Reviewer started
+CHANGES_REQUESTED,Edits requested
+ACCEPTED_BY_REVIEWER,Human reviewer accepted candidate within authority
+REJECTED,Human reviewer rejected candidate
+CLOSED,Workflow closed

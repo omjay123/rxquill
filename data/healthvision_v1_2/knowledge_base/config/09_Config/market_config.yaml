@@ -1,0 +1,6 @@
+markets:
+  US: {languages: [en-US], default_language: en-US, references: [US-FDA, US-FTC, US-HIPAA]}
+  DE: {languages: [de-DE, en], default_language: de-DE, references: [DE-HWG, EU-MDR, EU-IVDR, EU-GDPR]}
+  IN: {languages: [en-IN, hi-IN], default_language: en-IN, references: [IN-UCPMP, IN-UCMPMD, IN-ASCI]}
+human_review_required: [critical_findings, medical_accuracy, legal_scope, privacy, implied_claims, low_confidence]
+never_claim: [legal_compliance, clinical_approval, regulatory_approval, external_delivery]

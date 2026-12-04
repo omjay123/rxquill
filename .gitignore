@@ -1,0 +1,56 @@
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Backups and temporary files
+*.bak
+*.before_*
+*.tmp
+*.swp
+*_original.*
+
+# Local runtime data
+data/state/
+data/uploads/
+data/quarantine/
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime-generated images and reports
+data/generated/images/rxquill_*.png
+data/generated/images/rxquill_edit_smoke_test.png
+data/generated/chat_qa/
+data/generated/reports/
+
+# Keep curated benchmark data
+!data/generated/benchmark/
+!data/generated/images/HV-IMG-*.png
+
+# Exclude generated candidate images
+data/generated/images/*-CANDIDATE.png
+
+# Temporary outputs
+outputs/*
+!outputs/.gitkeep

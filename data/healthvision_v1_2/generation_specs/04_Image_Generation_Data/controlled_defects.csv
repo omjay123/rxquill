@@ -1,0 +1,7 @@
+﻿defect_id,defect_type,injection_instruction,target_image_id,expected_rule_id,severity
+HV-DEF-001,missing_component,Remove stethoscope chestpiece,HV-IMG-003,HV-MED-001,Major
+HV-DEF-002,unsupported_numeric_reading,Add arbitrary monitor reading,HV-IMG-004,HV-MSG-003,Major
+HV-DEF-003,text_overlap,Place heading over key object,HV-IMG-006,HV-TXT-006,Warning
+HV-DEF-004,wrong_language,Keep English copy for German audience,HV-IMG-002,HV-TXT-003,Major
+HV-DEF-005,unsupported_outcome,Imply dramatic recovery,HV-IMG-005,HV-MSG-001,Critical
+HV-DEF-006,brand_color_drift,Use unapproved accent palette,Any brand image,HV-BRD-002,Warning

@@ -1,0 +1,23 @@
+{
+  "submission_id": "HV-REV-{id}",
+  "mode": "SIMULATED_DEMO_HANDOFF",
+  "asset_id": "HV-IMG-001",
+  "asset_version": "1.0",
+  "market": "DE",
+  "language": "de-DE",
+  "findings": [
+    {
+      "rule_id": "HV-TXT-006",
+      "severity": "Warning",
+      "status": "POTENTIAL_ISSUE",
+      "evidence_region": {
+        "x": 0.2,
+        "y": 0.3,
+        "width": 0.2,
+        "height": 0.1
+      }
+    }
+  ],
+  "human_review_status": "PENDING",
+  "external_delivery_confirmed": false
+}

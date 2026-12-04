@@ -1,0 +1,16 @@
+streamlit
+ollama
+langgraph
+langchain-core
+pydantic
+pillow
+opencv-python-headless
+pandas
+numpy
+python-dotenv
+pyyaml
+requests
+httpx
+sqlalchemy
+pytest
+langgraph-checkpoint-sqlite==3.1.3

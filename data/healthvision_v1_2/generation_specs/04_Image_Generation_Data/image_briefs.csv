@@ -1,0 +1,7 @@
+﻿brief_id,image_family,purpose,audience,market,language,visible_text,brief,prohibited_elements,scene_id
+HV-BR-001,B,Hand hygiene awareness,General public,US,en-US,No,One adult washing hands at sink; soap dispenser visible; no text or claims,No identifiers,HV-SC-001
+HV-BR-002,B,Patient education consultation,Adults,DE,de-DE,Yes,One healthcare worker explaining a leaflet to an adult patient; approved heading only,No diagnosis text,HV-SC-002
+HV-BR-003,C,Stethoscope reference check,Healthcare learners,IN,en-IN,No,"One stethoscope; show earpieces, tubing and chestpiece fully",No brand/text,HV-SC-003
+HV-BR-004,C,Blood pressure monitor check,General public,IN,hi-IN,Yes,Cuff connected to monitor; label BP Monitor; no numeric reading,No patient,HV-SC-004
+HV-BR-005,B,Healthy movement awareness,General public,US,en-US,No,Two adults walking in a public park; no before-after or efficacy claims,No brand,HV-SC-005
+HV-BR-006,B+C,Localized hand hygiene pair,General public,DE,de-DE,Yes,Same handwashing scene; add approved German heading; preserve action and objects,No new claims,HV-SC-006

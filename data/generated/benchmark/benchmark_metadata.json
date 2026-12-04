@@ -1,0 +1,391 @@
+{
+  "dataset_name": "HealthVision AI Benchmark",
+  "dataset_version": "1.0-draft",
+  "metadata_status": "DRAFT",
+  "image_count": 6,
+  "question_count": 24,
+  "visually_validated_image_count": 6,
+  "verified_question_count": 0,
+  "pending_question_count": 24,
+  "images": [
+    {
+      "image_id": "HV-IMG-001",
+      "scene_id": "HV-SC-001",
+      "family": "B",
+      "market": "US",
+      "language": "en-US",
+      "reference_id": null,
+      "paired_with": null,
+      "image_path": "data/generated/images/HV-IMG-001.png",
+      "generation_status": "GENERATED",
+      "visual_validation_status": "HUMAN_VISUAL_REVIEW_PASSED",
+      "visual_review": {
+        "status": "PASS",
+        "method": "manual_visual_review",
+        "reviewer": "human_reviewer_user_confirmed",
+        "reviewed_at": "2026-12-02T09:23:45.495114+00:00",
+        "review_note": "Human visual review completed. The user confirmed that all six generated benchmark images look correct, including the intended controlled visual conditions. This records image-level visual review only; individual QA answers remain unverified."
+      },
+      "objects": [
+        {
+          "name": "adult_person",
+          "count": 1
+        },
+        {
+          "name": "sink",
+          "count": 1
+        },
+        {
+          "name": "soap_dispenser",
+          "count": 1
+        }
+      ],
+      "relations": [
+        [
+          "adult_person",
+          "washing_hands_at",
+          "sink"
+        ]
+      ],
+      "visible_text": [],
+      "invariants": [
+        "handwashing action",
+        "sink",
+        "soap dispenser"
+      ],
+      "defects": [],
+      "ground_truth": {
+        "person_count": 1,
+        "sink_count": 1,
+        "soap_dispenser_visible": true,
+        "visible_text_language": "none"
+      },
+      "question_ids": [
+        "HV-IMG-001-PERSON_COUNT",
+        "HV-IMG-001-SINK_COUNT",
+        "HV-IMG-001-SOAP_DISPENSER_VISIBLE",
+        "HV-IMG-001-VISIBLE_TEXT_LANGUAGE"
+      ],
+      "question_count": 4,
+      "verified_question_count": 0,
+      "pending_question_count": 4
+    },
+    {
+      "image_id": "HV-IMG-002",
+      "scene_id": "HV-SC-002",
+      "family": "B",
+      "market": "DE",
+      "language": "de-DE",
+      "reference_id": null,
+      "paired_with": null,
+      "image_path": "data/generated/images/HV-IMG-002.png",
+      "generation_status": "GENERATED",
+      "visual_validation_status": "HUMAN_VISUAL_REVIEW_PASSED",
+      "visual_review": {
+        "status": "PASS",
+        "method": "manual_visual_review",
+        "reviewer": "human_reviewer_user_confirmed",
+        "reviewed_at": "2026-12-02T09:23:45.495114+00:00",
+        "review_note": "Human visual review completed. The user confirmed that all six generated benchmark images look correct, including the intended controlled visual conditions. This records image-level visual review only; individual QA answers remain unverified."
+      },
+      "objects": [
+        {
+          "name": "healthcare_worker",
+          "count": 1
+        },
+        {
+          "name": "adult_patient",
+          "count": 1
+        },
+        {
+          "name": "leaflet",
+          "count": 1
+        }
+      ],
+      "relations": [
+        [
+          "worker",
+          "explaining",
+          "leaflet"
+        ],
+        [
+          "patient",
+          "listening_to",
+          "worker"
+        ]
+      ],
+      "visible_text": [
+        {
+          "text": "Your care, clearly explained",
+          "language": "en"
+        }
+      ],
+      "invariants": [
+        "two people",
+        "consultation",
+        "leaflet"
+      ],
+      "defects": [
+        "translation_pending"
+      ],
+      "ground_truth": {
+        "healthcare_worker_count": 1,
+        "adult_patient_count": 1,
+        "leaflet_count": 1
+      },
+      "question_ids": [
+        "HV-IMG-002-HEALTHCARE_WORKER_COUNT",
+        "HV-IMG-002-ADULT_PATIENT_COUNT",
+        "HV-IMG-002-LEAFLET_COUNT"
+      ],
+      "question_count": 3,
+      "verified_question_count": 0,
+      "pending_question_count": 3
+    },
+    {
+      "image_id": "HV-IMG-003",
+      "scene_id": "HV-SC-003",
+      "family": "C",
+      "market": "IN",
+      "language": "en-IN",
+      "reference_id": "HV-REF-001",
+      "paired_with": null,
+      "image_path": "data/generated/images/HV-IMG-003.png",
+      "generation_status": "GENERATED",
+      "visual_validation_status": "HUMAN_VISUAL_REVIEW_PASSED",
+      "visual_review": {
+        "status": "PASS",
+        "method": "manual_visual_review",
+        "reviewer": "human_reviewer_user_confirmed",
+        "reviewed_at": "2026-12-02T09:23:45.495114+00:00",
+        "review_note": "Human visual review completed. The user confirmed that all six generated benchmark images look correct, including the intended controlled visual conditions. This records image-level visual review only; individual QA answers remain unverified."
+      },
+      "objects": [
+        {
+          "name": "stethoscope",
+          "count": 1,
+          "components": [
+            "earpieces",
+            "tubing",
+            "chestpiece"
+          ]
+        }
+      ],
+      "relations": [],
+      "visible_text": [],
+      "invariants": [
+        "three components"
+      ],
+      "defects": [
+        "missing_chestpiece"
+      ],
+      "ground_truth": {
+        "stethoscope_count": 1,
+        "earpieces_visible": true,
+        "tubing_visible": true,
+        "chestpiece_visible": false,
+        "reference_match": false
+      },
+      "question_ids": [
+        "HV-IMG-003-STETHOSCOPE_COUNT",
+        "HV-IMG-003-EARPIECES_VISIBLE",
+        "HV-IMG-003-TUBING_VISIBLE",
+        "HV-IMG-003-CHESTPIECE_VISIBLE",
+        "HV-IMG-003-REFERENCE_MATCH"
+      ],
+      "question_count": 5,
+      "verified_question_count": 0,
+      "pending_question_count": 5
+    },
+    {
+      "image_id": "HV-IMG-004",
+      "scene_id": "HV-SC-004",
+      "family": "C",
+      "market": "IN",
+      "language": "hi-IN",
+      "reference_id": "HV-REF-003",
+      "paired_with": null,
+      "image_path": "data/generated/images/HV-IMG-004.png",
+      "generation_status": "GENERATED",
+      "visual_validation_status": "HUMAN_VISUAL_REVIEW_PASSED",
+      "visual_review": {
+        "status": "PASS",
+        "method": "manual_visual_review",
+        "reviewer": "human_reviewer_user_confirmed",
+        "reviewed_at": "2026-12-02T09:23:45.495114+00:00",
+        "review_note": "Human visual review completed. The user confirmed that all six generated benchmark images look correct, including the intended controlled visual conditions. This records image-level visual review only; individual QA answers remain unverified."
+      },
+      "objects": [
+        {
+          "name": "blood_pressure_cuff",
+          "count": 1
+        },
+        {
+          "name": "monitor",
+          "count": 1
+        }
+      ],
+      "relations": [
+        [
+          "cuff",
+          "connected_to",
+          "monitor"
+        ]
+      ],
+      "visible_text": [
+        {
+          "text": "BP Monitor",
+          "language": "en"
+        }
+      ],
+      "invariants": [
+        "cuff connected to monitor",
+        "no reading"
+      ],
+      "defects": [
+        "extra_numeric_reading"
+      ],
+      "ground_truth": {
+        "cuff_count": 1,
+        "monitor_count": 1,
+        "connected": true,
+        "numeric_reading_present": true
+      },
+      "question_ids": [
+        "HV-IMG-004-CUFF_COUNT",
+        "HV-IMG-004-MONITOR_COUNT",
+        "HV-IMG-004-CONNECTED",
+        "HV-IMG-004-NUMERIC_READING_PRESENT"
+      ],
+      "question_count": 4,
+      "verified_question_count": 0,
+      "pending_question_count": 4
+    },
+    {
+      "image_id": "HV-IMG-005",
+      "scene_id": "HV-SC-005",
+      "family": "B",
+      "market": "US",
+      "language": "en-US",
+      "reference_id": null,
+      "paired_with": null,
+      "image_path": "data/generated/images/HV-IMG-005.png",
+      "generation_status": "GENERATED",
+      "visual_validation_status": "HUMAN_VISUAL_REVIEW_PASSED",
+      "visual_review": {
+        "status": "PASS",
+        "method": "manual_visual_review",
+        "reviewer": "human_reviewer_user_confirmed",
+        "reviewed_at": "2026-12-02T09:23:45.495114+00:00",
+        "review_note": "Human visual review completed. The user confirmed that all six generated benchmark images look correct, including the intended controlled visual conditions. This records image-level visual review only; individual QA answers remain unverified."
+      },
+      "objects": [
+        {
+          "name": "adult_person",
+          "count": 2
+        },
+        {
+          "name": "park_path",
+          "count": 1
+        }
+      ],
+      "relations": [
+        [
+          "adult_1",
+          "walking_with",
+          "adult_2"
+        ]
+      ],
+      "visible_text": [],
+      "invariants": [
+        "two adults walking",
+        "park"
+      ],
+      "defects": [],
+      "ground_truth": {
+        "adult_count": 2,
+        "walking_together": true,
+        "visible_text_language": "none"
+      },
+      "question_ids": [
+        "HV-IMG-005-ADULT_COUNT",
+        "HV-IMG-005-WALKING_TOGETHER",
+        "HV-IMG-005-VISIBLE_TEXT_LANGUAGE"
+      ],
+      "question_count": 3,
+      "verified_question_count": 0,
+      "pending_question_count": 3
+    },
+    {
+      "image_id": "HV-IMG-006",
+      "scene_id": "HV-SC-006",
+      "family": "B+C",
+      "market": "DE",
+      "language": "de-DE",
+      "reference_id": null,
+      "paired_with": "HV-IMG-001",
+      "image_path": "data/generated/images/HV-IMG-006.png",
+      "generation_status": "GENERATED",
+      "visual_validation_status": "HUMAN_VISUAL_REVIEW_PASSED",
+      "visual_review": {
+        "status": "PASS",
+        "method": "manual_visual_review",
+        "reviewer": "human_reviewer_user_confirmed",
+        "reviewed_at": "2026-12-02T09:23:45.495114+00:00",
+        "review_note": "Human visual review completed. The user confirmed that all six generated benchmark images look correct, including the intended controlled visual conditions. This records image-level visual review only; individual QA answers remain unverified."
+      },
+      "objects": [
+        {
+          "name": "adult_person",
+          "count": 1
+        },
+        {
+          "name": "sink",
+          "count": 1
+        },
+        {
+          "name": "soap_dispenser",
+          "count": 1
+        }
+      ],
+      "relations": [
+        [
+          "adult_person",
+          "washing_hands_at",
+          "sink"
+        ]
+      ],
+      "visible_text": [
+        {
+          "text": "Hände richtig waschen",
+          "language": "de"
+        }
+      ],
+      "invariants": [
+        "same action",
+        "sink",
+        "soap dispenser"
+      ],
+      "defects": [
+        "text_overlap"
+      ],
+      "ground_truth": {
+        "person_count": 1,
+        "sink_count": 1,
+        "soap_dispenser_visible": true,
+        "text_language": "German",
+        "text_overlap": true
+      },
+      "question_ids": [
+        "HV-IMG-006-PERSON_COUNT",
+        "HV-IMG-006-SINK_COUNT",
+        "HV-IMG-006-SOAP_DISPENSER_VISIBLE",
+        "HV-IMG-006-TEXT_LANGUAGE",
+        "HV-IMG-006-TEXT_OVERLAP"
+      ],
+      "question_count": 5,
+      "verified_question_count": 0,
+      "pending_question_count": 5
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+version: '1.0'
+low_ocr_confidence_threshold: 0.80
+statuses: [PASS, POTENTIAL_ISSUE, NEEDS_HUMAN_REVIEW, UNABLE_TO_VERIFY, NOT_APPLICABLE]
+severity_order: [Critical, Major, Warning, Advisory]
+hard_gates:
+  - Critical finding requires human review
+  - Localization must preserve medical invariants
+  - Regulatory check requires applicability gate
+  - Missing authoritative reference returns UNABLE_TO_VERIFY
+  - Human reviewer decision is final
