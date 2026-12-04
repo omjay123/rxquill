@@ -1,4 +1,4 @@
-# RxQuill — HealthVision AI
+# RxQuill - HealthVision AI
 
 **Agentic Healthcare Image Generation, Understanding and Pre-Review Quality Assurance**
 
