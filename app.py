@@ -109,7 +109,7 @@ def submit_for_human_review(
         if existing.get("report_id") == report_id:
             return existing, False
 
-    from datetime import timezone
+    from datetime import datetime, timezone
 
     record = {
         "review_id": f"RXR-{uuid.uuid4().hex[:12].upper()}",

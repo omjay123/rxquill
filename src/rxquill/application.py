@@ -64,10 +64,10 @@ class RxQuillApplication:
             model=vlm_model,
             host=ollama_host,
         )
-
-        self.localization_comparison_service = LocalizationComparisonService(
-            vlm_client=self.vlm_client,
-        )
+        #
+        # self.localization_comparison_service = LocalizationComparisonService(
+        #     vlm_client=self.vlm_client,
+        # )
 
         self.image_understanding_service = ImageUnderstandingService(
             vlm_client=self.vlm_client,

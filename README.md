@@ -136,7 +136,7 @@ Start your local ComfyUI installation and ensure the configured FLUX.2 Klein wor
 ### Step 7: Launch RxQuill
 
 ```bash
-streamlit run app.py
+PYTHONPATH=src streamlit run app.py
 ```
 
 Open the local Streamlit URL displayed in the terminal.
@@ -165,8 +165,6 @@ Generated QA exports are stored under:
 These records are model-generated outputs and should not automatically be treated as verified ground truth. Review them before public distribution.
 
 ## 7. Benchmark Evaluation
-
-| Reference-required questions | 1 |
 
 ### Evaluation observations
 
